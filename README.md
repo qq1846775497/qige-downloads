@@ -4,7 +4,7 @@
 
 | 平台 | 下载 |
 | --- | --- |
-| Android · 原生 0.5.137 测试版 | [下载原生 APK](https://github.com/qq1846775497/qige-downloads/releases/download/android-v0.5.137/Qige-Android-0.5.137.apk) · [配对说明与校验值](https://github.com/qq1846775497/qige-downloads/releases/tag/android-v0.5.137) |
+| Android · React Native 0.5.138 | [下载 APK](https://github.com/qq1846775497/qige-downloads/releases/download/android-v0.5.138/Qige-Android-0.5.138.apk) · [配对说明与校验值](https://github.com/qq1846775497/qige-downloads/releases/tag/android-v0.5.138) |
 | Windows · x64 | [栖格桌面安装程序](https://github.com/qq1846775497/qige-downloads/releases/latest/download/Qige-Setup-windows-x64.exe) |
 | Dot 云电脑 · Node.js 22.4+ | [Dot 客户端与接入说明](https://github.com/qq1846775497/qige-downloads/releases/latest/download/qige-dot.zip) |
 
